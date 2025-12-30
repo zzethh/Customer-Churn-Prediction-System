@@ -1,0 +1,20 @@
+CustomerID,Name,Age,Gender,Tenure,Usage Frequency,Support Calls,Payment Delay,Subscription Type,Contract Length,Total Spend,Last Interaction,Churn_Probability
+A1B2C3D4,Alice Smith,34,Female,12,15,2,5,Standard,Annual,1000.0,10,0.13766797091797092
+E5F6G7H8,Bob Johnson,52,Male,48,22,0,0,Premium,Quarterly,1250.5,3,0.5603399470899472
+I9J0K1L2,Charlie Brown,25,Male,6,7,3,12,Premium,Quarterly,500.3,25,0.6081587301587302
+M3N4O5P6,Diana Prince,41,Female,36,18,3,2,Standard,Annual,500.0,7,0.6935158730158729
+Q7R8S9T0,Ethan Hunt,29,Male,12,12,2,15,Standard,Annual,505.0,20,0.0057671957671957
+U1V2W3X4,Fiona Glenanne,63,Female,55,10,0,0,Basic,Quarterly,210.1,30,0.7489444444444446
+Y5Z6A7B8,George Banks,45,Male,24,28,3,1,Standard,Annual,675.9,5,0.0103835978835978
+C9D0E1F2,Helen Troy,38,Female,15,5,4,18,Basic,Monthly,150.25,40,0.8930859788359791
+G3H4I5J6,Ivan Drago,31,Male,9,12,2,3,Premium,Annual,550.8,12,0.006574074074074
+K7L8M9N0,Jane Doe,22,Female,3,19,6,7,Basic,Monthly,280.4,18,0.7976946791214088
+P1Q2R3S4,Kyle Reese,48,Male,40,20,1,0,Standard,Quarterly,920.15,9,0.1878
+T5U6V7W8,Laura Palmer,57,Female,60,7,0,2,Premium,Quarterly,1105.3,2,0.0495
+X9Y0Z1A2,Mike Wheeler,19,Male,1,16,3,10,Basic,Monthly,180.0,22,0.8504880952380952
+B3C4D5E6,Nancy Drew,28,Female,18,21,0,0,Standard,Annual,490.7,6,0.8284484126984127
+F7G8H9I0,Oscar Wilde,50,Male,30,14,3,4,Premium,Annual,680.2,14,0.0073245157620157
+F6249052,Shubhem,30,Male,12,15,1,1,Premium,Monthly,700.0,10,0.8200886243386246
+A0EE5134,Zenith,30,Male,36,10,0,1,Premium,Quarterly,1200.0,4,0.2197698412698412
+02DDB0CA,Arnesh,24,Male,48,10,10,1,Premium,Annual,100.0,10,0.7756756021756022
+689BE251,Aditya,18,Male,30,15,3,3,Basic,Quarterly,1000.0,10,0.6897219030969033

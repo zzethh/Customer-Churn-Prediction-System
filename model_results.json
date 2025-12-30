@@ -1,0 +1,74 @@
+{
+    "model_name": "Optimized Random Forest Classifier",
+    "timestamp": "2025-11-01 20:13:17",
+    "dataset_info": {
+        "total_samples": 505206,
+        "total_features": 11,
+        "train_samples": 404164,
+        "test_samples": 101042,
+        "churn_rate": 0.5552032240313852
+    },
+    "performance_metrics": {
+        "Accuracy": 0.9363630965341145,
+        "Precision": 0.8983271047524339,
+        "Recall": 0.9983778676981765,
+        "F1-Score": 0.9457136585448221,
+        "ROC-AUC": 0.9532590942480293
+    },
+    "confusion_matrix": {
+        "TN": 38604,
+        "FP": 6339,
+        "FN": 91,
+        "TP": 56008
+    },
+    "best_parameters": {
+        "classifier__n_estimators": 400,
+        "classifier__min_samples_split": 15,
+        "classifier__min_samples_leaf": 1,
+        "classifier__max_features": "log2",
+        "classifier__max_depth": 50,
+        "classifier__bootstrap": false
+    },
+    "top_features": [
+        {
+            "Feature": "Support Calls",
+            "Importance": 0.2821833060697977
+        },
+        {
+            "Feature": "Total Spend",
+            "Importance": 0.1941437813450175
+        },
+        {
+            "Feature": "Payment Delay",
+            "Importance": 0.14160313206460398
+        },
+        {
+            "Feature": "Age",
+            "Importance": 0.12862904770721426
+        },
+        {
+            "Feature": "Contract Length_Monthly",
+            "Importance": 0.09476796096377263
+        },
+        {
+            "Feature": "Last Interaction",
+            "Importance": 0.05602655551681232
+        },
+        {
+            "Feature": "Tenure",
+            "Importance": 0.024456805478947824
+        },
+        {
+            "Feature": "Usage Frequency",
+            "Importance": 0.015529780133723357
+        },
+        {
+            "Feature": "Gender_Female",
+            "Importance": 0.015121706131674115
+        },
+        {
+            "Feature": "Contract Length_Annual",
+            "Importance": 0.015119266352990993
+        }
+    ]
+}
